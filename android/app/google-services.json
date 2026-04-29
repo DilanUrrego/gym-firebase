@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "844573863123",
+    "firebase_url": "https://tallermovil-ab86f-default-rtdb.firebaseio.com",
+    "project_id": "tallermovil-ab86f",
+    "storage_bucket": "tallermovil-ab86f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:844573863123:android:edf4575917a757a7227826",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "844573863123-u8o5p7ferpbf816lp6j98daq49v2aaoe.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCXpZe9BWIFj9_QPp-uweCPnkyEF4er5ew"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "844573863123-u8o5p7ferpbf816lp6j98daq49v2aaoe.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "844573863123-pp7hptlmfp5irniri7bqggedae091u0v.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.taskAppFirebase"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
