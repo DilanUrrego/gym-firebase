@@ -1,7 +1,7 @@
 # Task App Firebase
 
 A Flutter task management app with **offline-first** architecture. Tasks are stored locally with SQLite (via Drift) and synced to Firebase Firestore when online.
-
+CREATE AND UPDATE METHODS IMPLEMENTED (UPDATE ONLY WORKS FOR WEIGHT)
 ---
 
 ## Architecture
